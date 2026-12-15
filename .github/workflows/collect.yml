@@ -3,7 +3,7 @@ name: collect-tdx
 on:
   schedule:
     # 每 5 分鐘一次,避開整點(GitHub 整點時段比較忙,排程可能延遲或被略過)。時間為 UTC。
-    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
+    - cron: "1,6,11,16,21,26,31,36,41,46,51,56 * * * *"
   workflow_dispatch:  # 可以在網頁上手動按「Run workflow」測試
 
 permissions:
